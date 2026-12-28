@@ -1,10 +1,10 @@
 # Terms & Conditions – Hijri Plus
 
-Effective Date: 03 January 2026  
-App Name: Hijri Plus  
-Developer / Company: INTIRE TECHNOLOGY PRIVATE LIMITED  
-Company Email: support@intiretech.com  
-App Support Email: support.hijriplus@gmail.com
+**Effective Date:** 03 January 2027  
+**App Name:** Hijri Plus  
+**Developer / Company:** INTIRE TECHNOLOGY PRIVATE LIMITED  
+**Company Email:** support@intiretech.com  
+**App Support Email:** support.hijriplus@gmail.com
 
 ## 1. Introduction
 
@@ -232,5 +232,5 @@ support.hijriplus@gmail.com
 
 ---
 
-Terms & Conditions – Hijri Plus  
+**Terms & Conditions – Hijri Plus**  
 © 2027 INTIRE TECHNOLOGY PRIVATE LIMITED. All rights reserved.
