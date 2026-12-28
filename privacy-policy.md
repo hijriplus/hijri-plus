@@ -1,10 +1,10 @@
 # Privacy Policy – Hijri Plus
 
-Effective Date: 03 January 2027  
-App Name: Hijri Plus  
-Developer / Company: INTIRE TECHNOLOGY PRIVATE LIMITED  
-Company Email: support@intiretech.com  
-App Support Email: support.hijriplus@gmail.com
+**Effective Date:** 03 January 2027  
+**App Name:** Hijri Plus  
+**Developer / Company:** INTIRE TECHNOLOGY PRIVATE LIMITED  
+**Company Email:** support@intiretech.com  
+**App Support Email:** support.hijriplus@gmail.com
 
 Hijri Plus ("we", "our", or "the App") respects your privacy. This Privacy Policy explains what information the App accesses, how it is used, where it is stored, and how it may be processed when you use Hijri Plus.
 
