@@ -1,6 +1,6 @@
 # Terms & Conditions – Hijri Plus
 
-**Effective Date:** 03 January 2027  
+**Effective Date:** 04 January 2027  
 **App Name:** Hijri Plus  
 **Developer / Company:** INTIRE TECHNOLOGY PRIVATE LIMITED  
 **Company Email:** support@intiretech.com  
